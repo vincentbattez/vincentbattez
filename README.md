@@ -6,12 +6,10 @@
 
 ---
 
-🏅 Développeur front-end (vuejs) UX & accessibilité
-
-🚀 Forte affinité pour l'UX, l'UI et l’accessibilité
+🏅 Full-Stack Developer User-Centric - Building real AI-powered products
 
 ---
 
-✅ Disponible pour mission freelance (développeur front-end)
+✅ Disponible pour mission freelance
 
 [![Prendre rendez-vous](https://img.shields.io/badge/Prendre_RDV-00897B?style=for-the-badge&logo=GoogleMeet&logoColor=white)](https://vincentbattez.dev/go/entretien?s=gh)
