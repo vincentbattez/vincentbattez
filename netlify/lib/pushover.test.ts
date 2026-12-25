@@ -119,6 +119,15 @@ describe("notify-call", () => {
 
       expect(fetchMock).not.toHaveBeenCalled();
     });
+
+    it("un client sans Fetch Metadata dont l'Origin est un autre site", async () => {
+      const request = callRequest({ origin: "https://evil.test" });
+      request.headers.delete("sec-fetch-site");
+
+      await notifyCall(request);
+
+      expect(fetchMock).not.toHaveBeenCalled();
+    });
   });
 });
 

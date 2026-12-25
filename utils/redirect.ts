@@ -102,8 +102,10 @@ export function isDownloadRedirect(redirectId: string): boolean {
 }
 
 // Côté client (site statique). keepalive : la requête survit au replace() suivant.
+// `navigator.webdriver` trahit un navigateur piloté (Puppeteer, Playwright),
+// même sous un User-Agent ordinaire que la function laisserait passer.
 export function notifyCall(redirectId: string): void {
-  if (redirectId !== "call" || !import.meta.client) {
+  if (redirectId !== "call" || !import.meta.client || navigator.webdriver) {
     return;
   }
 
