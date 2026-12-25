@@ -48,6 +48,7 @@
     "@openrouter/ai-sdk-provider": "^3.1.0",
     "@posthog/nuxt": "^1.8.0",
     "ai": "^7.0.153",
+    "isbot": "^5.2.6",
     "nuxt-llms": "^0.3.0",
     "posthog-node": "^5.57.1",
     "zod": "^4.6.7"
